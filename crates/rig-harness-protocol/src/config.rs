@@ -279,6 +279,11 @@ or memory, and rig's tools over MCP.";
                 "The watch tool and /watch: the agent says which files it waits on (one there, \
 gone, or holding a text) and is woken with a message when one changes, and every few minutes \
 while none does, until it says it is done.";
+            off rig_hidden_desktop_wayland::HiddenDesktopWaylandPlugin,
+                "rig-hidden-desktop-wayland", "rig-hidden-desktop-wayland", ["linux"], None,
+                "Hidden Wayland desktop: the desktop and screen tools and /desktop, running GUI \
+apps and disposable Firefox profiles on an isolated headless Wayland compositor (sway) with \
+persistent virtual input, inline PNG screenshots, isolated clipboard, and crash-safe teardown.";
         }
     };
 }
